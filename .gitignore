@@ -1,0 +1,36 @@
+# Secrets & environment files
+.env
+.env.*
+!.env.example
+
+# Local workspace inventory & client/brand data (never publish publicly)
+/WORKSPACE.md
+/brand/
+/clients/
+/renders/
+/references/
+/output/
+/research/
+/work/
+/_tmp_pv/
+/Claude outputs/
+
+# Reference repositories (cloned locally via scripts/clone-repos.sh)
+/repos/
+
+# Heavy local media libraries in skills
+/.claude/skills/ghost-editor/library/
+
+# Local scratch & backup files
+/bye.json
+*.bak
+*.bak-*
+
+# OS & tool caches
+.DS_Store
+**/.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+.venv-*/

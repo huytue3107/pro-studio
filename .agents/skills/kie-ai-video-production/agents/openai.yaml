@@ -1,0 +1,4 @@
+interface:
+  display_name: "KIE AI Video Production"
+  short_description: "Tạo và chỉnh video KIE, duyệt frame, kiểm soát credit"
+  default_prompt: "Dùng $kie-ai-video-production để tạo hoặc chỉnh sửa video từ brief và tư liệu của tôi, giữ các chi tiết đã duyệt và kiểm tra bản xuất."
